@@ -5,6 +5,7 @@ services:
       - "5432:5432"
     env_file: 
       - .env
+    entrypoint: entrypoint.sh
   pgadmin:
     image: dpage/pgadmin4
     ports:
